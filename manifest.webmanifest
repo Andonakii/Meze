@@ -1,1 +1,24 @@
-{"name":"Meze","short_name":"Meze","start_url":"./","scope":"./","display":"standalone","background_color":"#F5F1E5","theme_color":"#F5F1E5","icons":[{"src":"meze-icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any"}]}
+{
+  "name": "Meze",
+  "short_name": "Meze",
+  "start_url": "/Meze/",
+  "scope": "/Meze/",
+  "display": "standalone",
+  "background_color": "#F5F1E5",
+  "theme_color": "#F5F1E5",
+  "icons": [
+    {
+      "src": "/Meze/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "meze-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ],
+  "id": "/Meze/"
+}
